@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Baklava · Restoranın AI Genel Müdürü</title>
+<link rel="icon" href="assets/baklavalabs_icon.jpeg" type="image/jpeg">
+
+<!-- Profesyonel tipografi: Inter (UI) + Source Serif 4 (vurgu başlıklar) -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="styles-menu-spy.css">
+<link rel="stylesheet" href="styles-campaign-reels.css">
+
+<!-- Leaflet · gerçek harita -->
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+      integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin=""/>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+        integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+
+<!-- Chart.js · gerçek grafikler -->
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+</head>
+<body>
+
+<div class="app">
+
+  <!-- ─── Sidebar ─── -->
+  <aside class="sidebar">
+    <div class="brand">
+      <div class="logo"><img src="assets/baklavalabs_icon.jpeg" alt="Baklava"></div>
+      <div>
+        <img class="wordmark" src="assets/baklavalabs_wordmark.jpeg" alt="Baklava">
+      </div>
+    </div>
+
+    <nav class="sidebar-nav"></nav>
+
+    <div class="sidebar-foot">
+      <div class="avatar">SD</div>
+      <div class="who">
+        <b>Sahibi</b>
+        <span>Sensei Devil's Pizza</span>
+      </div>
+    </div>
+  </aside>
+
+  <!-- ─── Main ─── -->
+  <main class="main">
+
+    <header class="topbar">
+      <div class="search">
+        <svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+        <input placeholder="Müşteri, ajan, rapor ara..." />
+        <span class="kbd">⌘K</span>
+      </div>
+      <button class="cmd-btn">
+        <svg class="ic" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.91 5.85L19.76 11 13.91 12.85 12 19 10.09 12.85 4.24 11l5.85-2.15L12 3z"/></svg>
+        <span>Mudur'a sor</span>
+      </button>
+      <button class="icon-btn" title="Bildirimler">
+        <svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg>
+        <span class="dot"></span>
+      </button>
+      <button class="icon-btn" title="Yardım">?</button>
+    </header>
+
+    <div class="view"></div>
+
+  </main>
+</div>
+
+<!-- Temel veri -->
+<script src="data.js"></script>
+
+<!-- Ajan registry & yardımcılar -->
+<script src="agents/_init.js"></script>
+
+<!-- Faz 2 · Gerçek implementasyon modülleri -->
+<script src="agents/lib/competitor-scan.js"></script>
+<script src="agents/lib/google-services.js"></script>
+<script src="agents/lib/our-restaurant.js"></script>
+<script src="agents/lib/review-reply.js"></script>
+<script src="agents/lib/supabase-sync.js"></script>
+<script src="agents/lib/menu-spy.js"></script>
+<script src="agents/lib/campaign-strategy.js"></script>
+<script src="agents/lib/instagram-intel.js"></script>
+<script src="agents/lib/ig-scraper.js"></script>
+<script src="agents/lib/post-studio.js"></script>
+<script src="agents/lib/menu-eng-queue.js"></script>
+<script src="agents/lib/popular-times.js"></script>
+<script src="agents/lib/forecast-engine.js"></script>
+<!-- Instagram embed renderer (Reels Studio modal için) -->
+<script async src="https://www.instagram.com/embed.js"></script>
+
+<!-- 37 Ajan (her biri kendi dosyasında — Faz 2'de gerçek implementasyon eklenecek) -->
+<script src="agents/00-mudur.js"></script>
+<script src="agents/01-pricing.js"></script>
+<script src="agents/02-menu-engineering.js"></script>
+<script src="agents/03-vardiya.js"></script>
+<script src="agents/04-iade.js"></script>
+<script src="agents/05-atik.js"></script>
+<script src="agents/06-tedarikci.js"></script>
+<script src="agents/07-recete.js"></script>
+<script src="agents/08-visual.js"></script>
+<script src="agents/09-reels.js"></script>
+<script src="agents/10-yorum-yanit.js"></script>
+<script src="agents/11-kampanya.js"></script>
+<script src="agents/12-coklu-dil.js"></script>
+<script src="agents/13-sesli-siparis.js"></script>
+<script src="agents/14-whatsapp.js"></script>
+<script src="agents/15-alerjen.js"></script>
+<script src="agents/16-crm-winback.js"></script>
+<script src="agents/17-compliance.js"></script>
+<script src="agents/18-rakip-harita.js"></script>
+<script src="agents/19-yorum-madenci.js"></script>
+<script src="agents/20-menu-casusu.js"></script>
+<script src="agents/21-bosluk.js"></script>
+<script src="agents/22-trend.js"></script>
+<script src="agents/23-kampanya-takipci.js"></script>
+<script src="agents/24-influencer.js"></script>
+<script src="agents/25-wait-time.js"></script>
+<script src="agents/26-content-calendar.js"></script>
+<script src="agents/27-auto-posting.js"></script>
+<script src="agents/28-dm-yanitlayici.js"></script>
+<script src="agents/29-ugc.js"></script>
+<script src="agents/30-topluluk.js"></script>
+<script src="agents/31-sentiment.js"></script>
+<script src="agents/32-yolo.js"></script>
+<script src="agents/33-forecast.js"></script>
+<script src="agents/34-segment.js"></script>
+<script src="agents/35-anomali.js"></script>
+<script src="agents/36-recommender.js"></script>
+
+<!-- Ana uygulama -->
+<script src="app.js"></script>
+</body>
+</html>

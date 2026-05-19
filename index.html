@@ -1,0 +1,648 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BaklavaLabs — Restoranın yeni omurgası</title>
+<meta name="description" content="BaklavaLabs; restoranınızın menüsünü, stoğunu, müşteri ilişkisini ve sosyal medyasını tek bir sakin panelde bir araya getirir.">
+<link rel="icon" href="assets/baklavalabs_icon.jpeg" type="image/jpeg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,400;9..144,500;9..144,600;9..144,700&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="launchpad.css">
+</head>
+<body>
+
+<!-- ───────── NAV ───────── -->
+<nav class="lp-nav" id="lpNav">
+  <a href="#top" class="lp-brand">
+    <img src="assets/baklavalabs_icon.jpeg" alt="">
+    <span class="b-name">Baklava<em class="b-labs">labs</em></span>
+  </a>
+  
+ 
+</nav>
+
+<!-- ───────── HERO ───────── -->
+<header class="lp-hero" id="top">
+  <div class="lp-grain"></div>
+  <div class="lp-hero-bg">
+    <span class="bg-blob b1"></span>
+    <span class="bg-blob b2"></span>
+    <span class="bg-blob b3"></span>
+  </div>
+
+
+
+  <div class="lp-hero-inner">
+    
+
+    <h1 class="hero-title">
+      <span class="ht-row"><span class="ht-word w1">Mutfağın</span> <span class="ht-word w2">ritmini</span></span>
+      <span class="ht-row"><span class="ht-word w3">bozmadan</span></span>
+      <span class="ht-row ht-italic"><em class="ht-word w4">her şeyi</em> <span class="ht-word w5">yönet.</span></span>
+    </h1>
+
+    <p class="hero-sub">
+      Fiyatlandırma, menü, yorumlar, rakip takibi ve sosyal medya —
+      hepsi tek bir <span class="under">sakin</span> panelde,
+      sizin onayınızı bekleyen sessiz öneriler halinde.
+    </p>
+
+    <div class="hero-cta">
+      <a href="panel.html" class="btn-primary">
+        <span>Paneli görmek için tıkla</span>
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+      </a>
+      
+    </div>
+
+   
+  </div>
+
+  <!-- floating card · fiyat önerisi -->
+  <div class="float-card lab-pricing">
+    <div class="lr-head">
+      <span class="lr-name">Fiyat önerisi</span>
+    </div>
+    <div class="lr-line"><span>Ürün</span><b>Künefe</b></div>
+    <div class="lr-line"><span>Şu anki fiyat</span><b>₺120</b></div>
+    <div class="lr-line"><span>Çevredeki ortalama</span><b>₺138</b></div>
+    <div class="lr-divider"></div>
+    <div class="lr-line out"><span>Önerilen</span><b>₺135</b></div>
+    <div class="lr-stamp">onayınızı bekliyor</div>
+  </div>
+
+  <!-- floating card · akşam tahmini -->
+  <div class="float-card lab-forecast">
+    <div class="lr-head">
+      <span class="lr-dot"></span>
+      <span class="lr-name">Akşam tahmini</span>
+    </div>
+    <div class="lr-row">
+      <span>Yoğunluk piki</span>
+      <b id="kpi1">19:00</b>
+    </div>
+    <div class="lr-row">
+      <span>Pencere</span>
+      <b>± 24 dk</b>
+    </div>
+    <div class="lr-row">
+      <span>Beklenen sipariş</span>
+      <b>~183</b>
+    </div>
+    <div class="lr-spark">
+      <svg viewBox="0 0 120 32" preserveAspectRatio="none">
+        <path d="M0,22 L15,18 L30,20 L45,12 L60,14 L75,8 L90,11 L105,4 L120,6" fill="none" stroke="currentColor" stroke-width="1.5" class="spark-path"/>
+      </svg>
+    </div>
+  </div>
+</header>
+
+<!-- ───────── MARQUEE ───────── -->
+<section class="lp-marquee" aria-hidden="true">
+  <div class="mq-track">
+    <span>Fiyat önerisi</span><span class="sep">✦</span>
+    <span>Menü analizi</span><span class="sep">✦</span>
+    <span>Akşam tahmini</span><span class="sep">✦</span>
+    <span>Yorum boyutları</span><span class="sep">✦</span>
+    <span>Yorum yanıtı</span><span class="sep">✦</span>
+    <span>Kampanya kurgusu</span><span class="sep">✦</span>
+    <span>Çevre taraması</span><span class="sep">✦</span>
+    <span>Rakip zayıflıkları</span><span class="sep">✦</span>
+    <span>İndirim takibi</span><span class="sep">✦</span>
+    <span>Yanında ne gider</span><span class="sep">✦</span>
+    <span>Tabak fotoğrafı</span><span class="sep">✦</span>
+    <span>Video fikirleri</span><span class="sep">✦</span>
+    <!-- repeat -->
+    <span>Fiyat önerisi</span><span class="sep">✦</span>
+    <span>Menü analizi</span><span class="sep">✦</span>
+    <span>Akşam tahmini</span><span class="sep">✦</span>
+    <span>Yorum boyutları</span><span class="sep">✦</span>
+    <span>Yorum yanıtı</span><span class="sep">✦</span>
+    <span>Kampanya kurgusu</span><span class="sep">✦</span>
+  </div>
+</section>
+
+<!-- ───────── STORY ───────── -->
+<section class="lp-story" id="story">
+  <div class="container split">
+    <div class="story-l">
+      <div class="section-tag">
+        <span></span>LAB-01 · Niye?
+      </div>
+      <h2 class="section-title reveal">
+        Bir restoran, <em>onlarca ekrandan</em> yönetilmemeli.<br>
+        <span class="muted-h">Mutfak, salon ve sosyal medya <u>aynı dili</u> konuşmalı.</span>
+      </h2>
+    </div>
+    <div class="story-r reveal d1">
+      <p class="lede">
+        Mekânınızın ruhuyla, birbirini tanımayan onlarca ekran arasında
+        kaybolan onca dakikayı geri vermek için yazıldı BaklavaLabs.
+      </p>
+      <p>
+        Menüyü, stoğu, müşteriyi ve sosyal medyayı
+        <strong>tek bir sakin yüzeye</strong> taşır;
+        mutfağın temposuna karışmaz.
+      </p>
+      <p>
+        Otomasyon, sahnenin arkasında. Karar, hep sizde kalır.
+      </p>
+      
+    </div>
+  </div>
+</section>
+
+<!-- ───────── PANEL PREVIEW ───────── -->
+<section class="lp-panel" id="panel">
+  <div class="container">
+    <div class="panel-head">
+      <div class="section-tag"><span></span>LAB-02 · panel önizlemesi</div>
+      <h2 class="section-title reveal">Ekrana baktığınızda <em>nefes alabilmelisiniz.</em></h2>
+      <p class="lede reveal d1">İstediğiniz şey iki tıkta. İstemediğiniz şey görünmez. Renkler sakin, yazılar nefesli.</p>
+    </div>
+
+    <div class="panel-frame reveal d1">
+      <div class="pf-bar">
+        <span class="pf-dot r"></span>
+        <span class="pf-dot y"></span>
+        <span class="pf-dot g"></span>
+      </div>
+      <div class="pf-body">
+        <aside class="pf-side">
+          <div class="pf-logo">
+            <img src="assets/baklavalabs_icon.jpeg" alt="">
+            <span>Baklava<em>labs</em></span>
+          </div>
+          <div class="pf-side-tag">modüller</div>
+          <ul>
+            <li class="active"><span class="pi"></span>Genel akış</li>
+            <li><span class="pi"></span>Fiyat & menü <span class="pf-c">2</span></li>
+            <li><span class="pi"></span>Tahmin & analiz <span class="pf-c">3</span></li>
+            <li><span class="pi"></span>Yorum & yanıt <span class="pf-c">3</span></li>
+            <li><span class="pi"></span>Çevre & rakip <span class="pf-c">3</span></li>
+            <li><span class="pi"></span>Sosyal medya <span class="pf-c">1</span></li>
+          </ul>
+          <div class="pf-side-tag">diğer</div>
+          <ul>
+            <li><span class="pi"></span>Geçmiş</li>
+            <li><span class="pi"></span>Ayarlar</li>
+          </ul>
+        </aside>
+        <main class="pf-main">
+          <div class="pf-row">
+            <div class="pf-kpi"><span>Çalışan modül</span><b><span data-count="12">0</span><em>/12</em></b><i class="up">hepsi sağlam</i></div>
+            <div class="pf-kpi"><span>Bugünkü çıktı</span><b><span data-count="47">0</span></b><i>iş bitti</i></div>
+            <div class="pf-kpi"><span>Onay bekleyen</span><b><span data-count="4">0</span></b><i class="down">öneri</i></div>
+            <div class="pf-kpi"><span>Akşam piki</span><b>19:00</b><i class="up">bekleniyor</i></div>
+          </div>
+          <div class="pf-chart">
+            <div class="pf-chart-head">
+              <h4>Akşam tahmini · sonraki 12 saat</h4>
+              <div class="pf-legend">
+                <span class="lg-a"></span>tahmin
+                <span class="lg-b"></span>aralık
+              </div>
+            </div>
+            <svg class="pf-svg" viewBox="0 0 600 180" preserveAspectRatio="none">
+              <defs>
+                <linearGradient id="lpg" x1="0" x2="0" y1="0" y2="1">
+                  <stop offset="0%" stop-color="#5a8f4e" stop-opacity=".22"/>
+                  <stop offset="100%" stop-color="#5a8f4e" stop-opacity="0"/>
+                </linearGradient>
+              </defs>
+              <g class="pf-grid">
+                <line x1="0" y1="40" x2="600" y2="40"/>
+                <line x1="0" y1="90" x2="600" y2="90"/>
+                <line x1="0" y1="140" x2="600" y2="140"/>
+              </g>
+              <path class="pf-area" d="M0,150 L40,140 L80,130 L120,115 L160,100 L200,95 L240,85 L280,70 L320,55 L360,45 L400,55 L440,75 L480,90 L520,110 L560,125 L600,140 L600,180 L0,180 Z" fill="url(#lpg)"/>
+              <path class="pf-line" d="M0,150 L40,140 L80,130 L120,115 L160,100 L200,95 L240,85 L280,70 L320,55 L360,45 L400,55 L440,75 L480,90 L520,110 L560,125 L600,140" fill="none" stroke="#3d6b35" stroke-width="2"/>
+              <path class="pf-line dash" d="M0,155 L40,148 L80,135 L120,120 L160,108 L200,100 L240,88 L280,72 L320,52 L360,42 L400,50 L440,70 L480,85 L520,105 L560,118 L600,135" fill="none" stroke="#c89a4a" stroke-width="1.5" stroke-dasharray="4 4"/>
+            </svg>
+          </div>
+          <div class="pf-foot">
+            <div class="pf-feed-head">
+              <span class="pf-feed-title">Son 1 saat · panel akışı</span>
+              <span class="pf-feed-live"><i></i>canlı</span>
+            </div>
+            <div class="pf-orders">
+              <div class="pf-order">
+                <span class="po-num">19:42</span>
+                <span class="po-info"><b>Fiyat önerisi</b> · 3 ürün için yeni fiyat hazırlandı</span>
+                <span class="po-state hazırlanıyor">onayınızda</span>
+              </div>
+              <div class="pf-order">
+                <span class="po-num">19:36</span>
+                <span class="po-info"><b>Görsel</b> · künefe için yeni tabak fotoğrafı çizildi</span>
+                <span class="po-state hazır">hazır</span>
+              </div>
+              <div class="pf-order">
+                <span class="po-num">19:14</span>
+                <span class="po-info"><b>Yorum analizi</b> · bu hafta 124 müşteri yorumu özetlendi</span>
+                <span class="po-state hazır">tamam</span>
+              </div>
+              <div class="pf-order">
+                <span class="po-num">18:55</span>
+                <span class="po-info"><b>Yorum yanıtı</b> · 4 yorum için yanıt taslağı yazıldı</span>
+                <span class="po-state yeni">onayınızda</span>
+              </div>
+            </div>
+          </div>
+        </main>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ───────── FEATURES ───────── -->
+<section class="lp-feats" id="crew">
+  <div class="container">
+    <div class="feats-head">
+      <div class="section-tag"><span></span>LAB-03 · modül haritası</div>
+      <h2 class="section-title reveal">On iki modül, <em>şu an çalışıyor.</em></h2>
+      <p class="lede reveal d1">Her birinin kendi mini-arayüzü, kendi sessiz işi. Arka planda dönüyor; ekrana yansıması işte böyle.</p>
+    </div>
+
+    <div class="feats-grid">
+
+      <!-- 01 · Pricing -->
+      <article class="feat-card reveal d1">
+        <div class="feat-pv pv-pricing">
+          <div class="pv-row"><span>Künefe</span><b class="old">₺120</b><b class="new">₺135</b></div>
+          <div class="pv-row"><span>Sini Baklava</span><b class="old">₺180</b><b class="new">₺195</b></div>
+          <div class="pv-row"><span>Türk Kahvesi</span><b class="old">₺75</b><b class="new">₺85</b></div>
+          <div class="pv-cursor"></div>
+        </div>
+        <div class="feat-body">
+          <div class="feat-meta"><span class="fm-num">01</span><span class="fm-tag">Fiyat</span><span class="fm-live"><i></i>aktif</span></div>
+          <h3>Fiyat önerisi</h3>
+          <p>Maliyeti, rakip fiyatları ve platform komisyonunu görür; her ürüne uygun fiyatı size önerir.</p>
+          <div class="feat-act">3 ürün için fiyat önerisi onayınızda</div>
+        </div>
+      </article>
+
+      <!-- 02 · Menu Engineering -->
+      <article class="feat-card reveal d2">
+        <div class="feat-pv pv-menu">
+          <div class="bm-grid">
+            <span class="bm-cell tl">Bilmece</span>
+            <span class="bm-cell tr">Yıldız</span>
+            <span class="bm-cell bl">Saban Atı</span>
+            <span class="bm-cell br">Kuyu</span>
+          </div>
+          <span class="bm-dot d1" title="Künefe"></span>
+          <span class="bm-dot d2" title="Türk Kahvesi"></span>
+          <span class="bm-dot d3" title="Salata"></span>
+          <span class="bm-dot d4" title="Su"></span>
+          <span class="bm-label">Künefe → Yıldız</span>
+        </div>
+        <div class="feat-body">
+          <div class="feat-meta"><span class="fm-num">02</span><span class="fm-tag">Menü</span><span class="fm-live"><i></i>aktif</span></div>
+          <h3>Menü analizi</h3>
+          <p>Hangi ürün yıldız, hangisi para kazandırmıyor — satışları okuyarak menüyü temizlemenize yardım eder.</p>
+          <div class="feat-act">Künefe yıldız ürün; salata zayıflıyor</div>
+        </div>
+      </article>
+
+      <!-- 03 · Forecast -->
+      <article class="feat-card reveal d3">
+        <div class="feat-pv pv-forecast">
+          <svg viewBox="0 0 240 100" preserveAspectRatio="none">
+            <defs><linearGradient id="fcg" x1="0" x2="0" y1="0" y2="1"><stop offset="0%" stop-color="#5a8f4e" stop-opacity=".25"/><stop offset="100%" stop-color="#5a8f4e" stop-opacity="0"/></linearGradient></defs>
+            <path class="fc-area" d="M0,80 L20,75 L40,68 L60,55 L80,42 L100,35 L120,30 L140,22 L160,30 L180,45 L200,60 L220,72 L240,82 L240,100 L0,100 Z" fill="url(#fcg)"/>
+            <path class="fc-line" d="M0,80 L20,75 L40,68 L60,55 L80,42 L100,35 L120,30 L140,22 L160,30 L180,45 L200,60 L220,72 L240,82" fill="none" stroke="#3d6b35" stroke-width="2"/>
+            <circle class="fc-peak" cx="140" cy="22" r="5" fill="#c89a4a"/>
+            <circle class="fc-peak-ring" cx="140" cy="22" r="5" fill="none" stroke="#c89a4a" stroke-width="1.5"/>
+          </svg>
+          <span class="fc-flag">19:00 · pik</span>
+        </div>
+        <div class="feat-body">
+          <div class="feat-meta"><span class="fm-num">03</span><span class="fm-tag">Tahmin</span><span class="fm-live"><i></i>aktif</span></div>
+          <h3>Akşam tahmini</h3>
+          <p>Hava, etkinlik ve sezon birlikte okunur; saat saat ne kadar yoğun olacağınızı önceden söyler.</p>
+          <div class="feat-act">Yarın 19:00'da yoğunluk piki bekleniyor</div>
+        </div>
+      </article>
+
+      <!-- 04 · Sentiment Miner -->
+      <article class="feat-card reveal d1">
+        <div class="feat-pv pv-sentiment">
+          <div class="sm-row"><span>Yemek</span><div class="sm-bar"><i style="--w:92%;--c:#5a8f4e"></i></div><b>4.6</b></div>
+          <div class="sm-row"><span>Servis</span><div class="sm-bar"><i style="--w:64%;--c:#c89a4a"></i></div><b>3.2</b></div>
+          <div class="sm-row"><span>Fiyat</span><div class="sm-bar"><i style="--w:82%;--c:#5a8f4e"></i></div><b>4.1</b></div>
+          <div class="sm-row"><span>Hız</span><div class="sm-bar"><i style="--w:56%;--c:#b46758"></i></div><b>2.8</b></div>
+        </div>
+        <div class="feat-body">
+          <div class="feat-meta"><span class="fm-num">04</span><span class="fm-tag">Yorum analizi</span><span class="fm-live"><i></i>aktif</span></div>
+          <h3>Yorum boyutları</h3>
+          <p>Müşteri yorumlarını yemek, servis, fiyat ve hız olarak ayırır; her birine ayrı puan verir.</p>
+          <div class="feat-act">Servis hızı puanı düşüyor — dikkat</div>
+        </div>
+      </article>
+
+      <!-- 05 · Yorum Yanıt Botu -->
+      <article class="feat-card reveal d2">
+        <div class="feat-pv pv-reply">
+          <div class="rp-bubble in">"Künefe muhteşemdi, servis yavaştı." <span class="rp-stars">★★★☆☆</span></div>
+          <div class="rp-bubble out"><span class="rp-type">Geri bildiriminiz için teşekkürler, servis hızını <i class="rp-cur"></i></span></div>
+        </div>
+        <div class="feat-body">
+          <div class="feat-meta"><span class="fm-num">05</span><span class="fm-tag">Yanıt</span><span class="fm-live"><i></i>aktif</span></div>
+          <h3>Yorum yanıtı</h3>
+          <p>Google, Yemeksepeti ve diğerlerine düşen yorumlara sizin tonunuzda kibar bir yanıt taslağı hazırlar.</p>
+          <div class="feat-act">Bu hafta 124 yanıt hazırlandı; 4 tanesi sizi bekliyor</div>
+        </div>
+      </article>
+
+      <!-- 06 · Kampanya Stratejisti -->
+      <article class="feat-card reveal d3">
+        <div class="feat-pv pv-campaign">
+          <div class="cp-badge">2 al<br><b>1 öde</b></div>
+          <div class="cp-text">
+            <div class="cp-row"><span>Salı</span><b>14:00 – 17:00</b></div>
+            <div class="cp-row"><span>Hedef</span><b>düşük talep</b></div>
+            <div class="cp-row"><span>Beklenen lift</span><b class="up">+%34</b></div>
+          </div>
+        </div>
+        <div class="feat-body">
+          <div class="feat-meta"><span class="fm-num">06</span><span class="fm-tag">Kampanya</span><span class="fm-live"><i></i>aktif</span></div>
+          <h3>Kampanya kurgusu</h3>
+          <p>Dük dük saatleri bulur, uygun bir indirim veya menü kurgular; siz "yayımla" derseniz platformlara koyar.</p>
+          <div class="feat-act">Salı 14:00–17:00 için "2 al 1 öde" hazır</div>
+        </div>
+      </article>
+
+      <!-- 07 · Rakip Analizi -->
+      <article class="feat-card reveal d1">
+        <div class="feat-pv pv-radar">
+          <div class="rd-ring r1"></div>
+          <div class="rd-ring r2"></div>
+          <div class="rd-ring r3"></div>
+          <div class="rd-sweep"></div>
+          <div class="rd-center"></div>
+          <div class="rd-blip" style="top:22%;left:65%"></div>
+          <div class="rd-blip b2" style="top:55%;left:22%"></div>
+          <div class="rd-blip b3" style="top:70%;left:60%"></div>
+          <div class="rd-blip b4 new" style="top:30%;left:35%"></div>
+          <span class="rd-label">14 rakip · 2 yeni</span>
+        </div>
+        <div class="feat-body">
+          <div class="feat-meta"><span class="fm-num">07</span><span class="fm-tag">Çevre</span><span class="fm-live"><i></i>aktif</span></div>
+          <h3>Çevre taraması</h3>
+          <p>2 km yarıçapta açılan, kapanan ya da popüler hale gelen restoranları izler; sizi haberdar eder.</p>
+          <div class="feat-act">Gece 2 yeni rakip restoran açılmış</div>
+        </div>
+      </article>
+
+      <!-- 08 · Yorum Madenci -->
+      <article class="feat-card reveal d2">
+        <div class="feat-pv pv-miner">
+          <div class="ym-card">
+            <div class="ym-name">Rakip A</div>
+            <div class="ym-issue"><span>yavaş servis</span><b>×34</b></div>
+            <div class="ym-issue"><span>küçük porsiyon</span><b>×18</b></div>
+          </div>
+          <div class="ym-card d">
+            <div class="ym-name">Rakip B</div>
+            <div class="ym-issue"><span>yavaş servis</span><b>×27</b></div>
+          </div>
+          <div class="ym-flash">fırsat: hızlı servis</div>
+        </div>
+        <div class="feat-body">
+          <div class="feat-meta"><span class="fm-num">08</span><span class="fm-tag">Rakip yorumu</span><span class="fm-live"><i></i>aktif</span></div>
+          <h3>Rakip zayıflıkları</h3>
+          <p>Rakiplerin Google yorumlarını okur; şikâyet edilen konuları sizin güçlü olduğunuz fırsatlara çevirir.</p>
+          <div class="feat-act">3 rakipte "yavaş servis" şikâyeti yoğun</div>
+        </div>
+      </article>
+
+      <!-- 09 · Kampanya Takipçisi -->
+      <article class="feat-card reveal d3">
+        <div class="feat-pv pv-track">
+          <div class="tk-time">
+            <div class="tk-mark"><i></i><span>Sa</span></div>
+            <div class="tk-mark"><i></i><span>Ça</span></div>
+            <div class="tk-mark active"><i></i><span>Pe</span></div>
+            <div class="tk-mark"><i></i><span>Cu</span></div>
+            <div class="tk-mark"><i></i><span>Ct</span></div>
+            <div class="tk-mark"><i></i><span>Pa</span></div>
+          </div>
+          <div class="tk-promos">
+            <span class="tk-promo" style="--l:8%;--w:25%">Rakip A · %20</span>
+            <span class="tk-promo b" style="--l:45%;--w:35%">Rakip C · 1+1</span>
+            <span class="tk-promo c" style="--l:62%;--w:20%">Counter</span>
+          </div>
+        </div>
+        <div class="feat-body">
+          <div class="feat-meta"><span class="fm-num">09</span><span class="fm-tag">Rakip indirim</span><span class="fm-live"><i></i>aktif</span></div>
+          <h3>Rakip indirim takibi</h3>
+          <p>Yandaki dükkânların indirimlerini takip eder; gerektiğinde size karşı bir teklif hazırlar.</p>
+          <div class="feat-act">Yandaki dükkân %20 indirimde; karşı teklif hazır</div>
+        </div>
+      </article>
+
+      <!-- 10 · Recommender -->
+      <article class="feat-card reveal d1">
+        <div class="feat-pv pv-recom">
+          <div class="rc-cart">
+            <div class="rc-item">Künefe</div>
+            <div class="rc-plus">+</div>
+            <div class="rc-suggest">Türk Kahvesi <em>+18%</em></div>
+          </div>
+          <div class="rc-meter"><i></i></div>
+          <span class="rc-label">sepet büyümesi</span>
+        </div>
+        <div class="feat-body">
+          <div class="feat-meta"><span class="fm-num">10</span><span class="fm-tag">Üst satış</span><span class="fm-live"><i></i>aktif</span></div>
+          <h3>Yanında ne gider</h3>
+          <p>QR menüde, paket sitelerinde ve garson tabletinde “şunu da deneyin” önerisi yapar; sepeti büyütür.</p>
+          <div class="feat-act">Ortalama sepet bu ay %18 büyüdü</div>
+        </div>
+      </article>
+
+      <!-- 11 · Visual Content -->
+      <article class="feat-card reveal d2">
+        <div class="feat-pv pv-visual">
+          <div class="vc-frame">
+            <div class="vc-skeleton">
+              <span></span><span></span><span></span>
+            </div>
+            <div class="vc-img"></div>
+          </div>
+          <span class="vc-label">tabak görseli üretiliyor</span>
+        </div>
+        <div class="feat-body">
+          <div class="feat-meta"><span class="fm-num">11</span><span class="fm-tag">Görsel</span><span class="fm-live"><i></i>aktif</span></div>
+          <h3>Tabak fotoğrafı</h3>
+          <p>Profesyonel görünen tabak fotoğraflarını çizer. Menüde, sosyal medyada, paylaşımda kullanabilirsiniz.</p>
+          <div class="feat-act">Bu ay 47 tabak fotoğrafı çizildi</div>
+        </div>
+      </article>
+
+      <!-- 12 · Reels Studio -->
+      <article class="feat-card reveal d3">
+        <div class="feat-pv pv-reels">
+          <div class="rl-phone">
+            <div class="rl-screen">
+              <div class="rl-slide s1"><span>künefe yakın çekim</span></div>
+              <div class="rl-slide s2"><span>servis hızı</span></div>
+              <div class="rl-slide s3"><span>tatlı tabağı</span></div>
+            </div>
+            <div class="rl-dots"><i></i><i></i><i></i></div>
+          </div>
+          <div class="rl-ideas">
+            <span>5 video fikri</span>
+            <b>hazır</b>
+          </div>
+        </div>
+        <div class="feat-body">
+          <div class="feat-meta"><span class="fm-num">12</span><span class="fm-tag">Sosyal medya</span><span class="fm-live"><i></i>aktif</span></div>
+          <h3>Video fikirleri</h3>
+          <p>Rakiplerin Instagram paylaşımlarını okur; sizin güçlü yanlarınızla harmanlayarak hazır video fikirleri çıkarır.</p>
+          <div class="feat-act">Rakiplerin Instagram'ından 5 video fikri çıktı</div>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- ───────── BIG PULL QUOTE ───────── -->
+<section class="lp-pull">
+  <div class="container">
+    <p class="pull-quote reveal">
+      <span class="pq-mark">"</span>
+      <span class="pq-line">Mutfağı tanımayan</span>
+      <span class="pq-line">bir <em>yazılım</em>,</span>
+      <span class="pq-line">restorana ancak</span>
+      <span class="pq-line"><u>yük olur.</u></span>
+    </p>
+    <div class="pull-by reveal d1">— bu yüzden BaklavaLabs var</div>
+  </div>
+</section>
+
+<!-- ───────── DAY ───────── -->
+<section class="lp-day" id="gun">
+  <div class="container">
+    <div class="section-tag"><span></span>LAB-04 · saha günlüğü</div>
+    <h2 class="section-title reveal">BaklavaLabs · <em>tipik bir cumartesi.</em></h2>
+    <p class="lede reveal d1">Pilot mekândan bir gün. Çalışan modüller, ürettiği çıktılar, alan onayları.</p>
+
+    <div class="day-rail">
+      <div class="day-line"></div>
+
+      <div class="day-step reveal d1">
+        <div class="ds-time">08:14</div>
+        <div class="ds-dot"></div>
+        <div class="ds-card">
+          <h4>Çevre özeti masanıza düşer</h4>
+          <p>Mahallenizde gece açılan 2 yeni rakip restoran var. Kısa bir not olarak önünüze gelir; isterseniz detaya bakarsınız.</p>
+        </div>
+      </div>
+
+      <div class="day-step reveal d2">
+        <div class="ds-time">11:30</div>
+        <div class="ds-dot"></div>
+        <div class="ds-card">
+          <h4>Menüdeki yıldız ve zayıf ürünler</h4>
+          <p>Son haftanın satışları okundu: Künefe yıldız ürününüz, salata satmıyor. Menüde sıralamayı değiştirme önerisi onayınızı bekler.</p>
+        </div>
+      </div>
+
+      <div class="day-step reveal d3">
+        <div class="ds-time">14:05</div>
+        <div class="ds-dot"></div>
+        <div class="ds-card">
+          <h4>1 yıldızlı yorum düşer</h4>
+          <p>Şikâyet "servis yavaştı" olarak okunur, sizin tonunuzda kibar bir yanıt taslağı hazırlanır. Siz "gönder" demeden kimseye gitmez.</p>
+        </div>
+      </div>
+
+      <div class="day-step reveal d1">
+        <div class="ds-time">17:20</div>
+        <div class="ds-dot"></div>
+        <div class="ds-card">
+          <h4>Görsel ve sosyal medya hazır</h4>
+          <p>Bugünkü tabaktan 3 platform fotoğrafı, rakiplerin paylaşımlarına bakılıp 5 video fikri taslaklandı. Hangisini yayımlayacağınız size kalır.</p>
+        </div>
+      </div>
+
+      <div class="day-step reveal d2">
+        <div class="ds-time">19:00</div>
+        <div class="ds-dot pulse"></div>
+        <div class="ds-card">
+          <h4>Akşam piki başlar</h4>
+          <p>Sabahki tahmin tutuyor: 19:00 civarı en yoğun saat. Mutfak hazırlığı yapılmış, garson planı önceden güncellenmişti.</p>
+        </div>
+      </div>
+
+      <div class="day-step reveal d3">
+        <div class="ds-time">23:55</div>
+        <div class="ds-dot"></div>
+        <div class="ds-card">
+          <h4>Günün özeti</h4>
+          <p>Bugün 47 iş yapıldı, 6 öneriyi siz onayladınız. Yarın sabah 08:00'de yeni gün için her şey kendiliğinden başlar.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+<!-- ───────── CTA ───────── -->
+<section class="lp-cta">
+  <div class="container cta-wrap">
+    <div class="cta-l">
+      <div class="section-tag light"><span></span>Erken erişim</div>
+      <h2 class="section-title reveal">
+        Mekânınızı <em>tanımamızı</em> isteyin.<br>
+        <span class="muted-h">Bir hafta içinde ilk içgörüleri yollayalım.</span>
+      </h2>
+    </div>
+    <form class="cta-form reveal d1" onsubmit="event.preventDefault(); this.classList.add('sent');">
+      <label>
+        <span>Mekânınızın adı</span>
+        <input type="text" placeholder="Baklava Mutfağı" required>
+      </label>
+      <label>
+        <span>E-posta</span>
+        <input type="email" placeholder="merhaba@restoraniniz.com" required>
+      </label>
+      <button type="submit">
+        <span class="b-default">Beni listeye al</span>
+        <span class="b-sent">Aldık, en kısa zamanda yazıyoruz ✦</span>
+      </button>
+      <small>Spam yok. Sadece sizinle ilgili olanı yollarız.</small>
+    </form>
+  </div>
+</section>
+
+<!-- ───────── FOOTER ───────── -->
+<footer class="lp-foot">
+  <div class="container ft-inner">
+    <div class="ft-brand">
+      <img src="assets/baklavalabs_icon.jpeg" alt="">
+      <div>
+        <b>Baklava<em>labs</em></b>
+      </div>
+    </div>
+    <div class="ft-cols">
+     
+      
+      <div>
+        <h5>İletişim</h5>
+        <a href="mailto:info@baklavalabs.com">info@baklavalabs.com</a>
+      </div>
+    </div>
+  </div>
+  <div class="ft-bottom container">
+    <span>© 2026 BaklavaLabs</span>
+  </div>
+</footer>
+
+<script src="launchpad.js"></script>
+</body>
+</html>

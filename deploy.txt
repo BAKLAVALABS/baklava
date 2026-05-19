@@ -1,0 +1,1 @@
+rsync -avz --exclude='node_modules' --exclude='.git' --exclude='.chrome-profile' --exclude='*.zip' --exclude='*.pptx' --exclude='*.pdf' /Users/krc/Downloads/xPOS/baklava-panel/ root@213.238.180.178:/var/www/baklava/ && ssh root@213.238.180.178 "cd /var/www/baklava && pm2 restart baklava"

@@ -1,0 +1,27 @@
+# Dependencies
+node_modules/
+package-lock.json.bak
+
+# Local config (API keys, secrets)
+config.local.js
+.env
+.env.*
+*.env
+
+# Server runtime / puppeteer profile
+server/.chrome-profile/
+server/.cache/
+*.log
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+
+# Build artifacts
+dist/
+build/
+.cache/
+.firebase/
